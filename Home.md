@@ -1,5 +1,5 @@
 # DNS 
-* Check if DNS is susceptible to Cache poisoning - https://www.dns-oarc.net/oarc/services/porttest
+* Check if DNS resolver is susceptible to cache poisoning - https://www.dns-oarc.net/oarc/services/porttest
 * DNS entropy test - http://entropy.dns-oarc.net/test/
 * Passive DNS port test using python - https://jon.oberheide.org/pdpt/
 # Virustotal
