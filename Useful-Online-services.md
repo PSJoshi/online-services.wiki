@@ -5,7 +5,7 @@
 # Virustotal
 * IP information - https://www.virustotal.com/en/ip-address/ip/information/ Replace "ip" with real ip, say, 8.8.8.8 while querying
 
-# Exploit database:
+# Exploit databases
 * http://milw00rm.org/search.php
 * http://iedb.ir/search.php
 * https://packetstormsecurity.com/search
