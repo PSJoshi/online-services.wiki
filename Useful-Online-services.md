@@ -4,3 +4,10 @@
 * Passive DNS port test using python - https://jon.oberheide.org/pdpt/
 # Virustotal
 * IP information - https://www.virustotal.com/en/ip-address/ip/information/ Replace "ip" with real ip, say, 8.8.8.8 while querying
+
+# Exploit database:
+* http://milw00rm.org/search.php
+* http://iedb.ir/search.php
+* https://packetstormsecurity.com/search
+* https://www.exploit-db.com/
+* https://www.intelligentexploit.com/
