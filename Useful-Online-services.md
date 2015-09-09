@@ -19,3 +19,9 @@
 
 # Have I been pwned
 * https://haveibeenpwned.com/
+
+# SSL/TLS checks
+* [SSL Lab test](https://www.ssllabs.com/ssltest/) 
+* [Certificate revocation check](https://certificate.revocationcheck.com/)
+* [How is my SSL Client](https://www.howsmyssl.com/)
+* [RC4 check](https://rc4.io/)
