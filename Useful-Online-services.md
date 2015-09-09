@@ -4,6 +4,8 @@
 * Passive DNS port test using python - https://jon.oberheide.org/pdpt/
 # Virustotal
 * IP information - https://www.virustotal.com/en/ip-address/ip/information/ Replace "ip" with real ip, say, 8.8.8.8 while querying
+* DNS Measurement Factory - http://dns.measurement-factory.com/tools/
+* DNS inspect - http://www.dnsinspect.com/
 
 # Exploit databases
 * http://milw00rm.org/search.php
