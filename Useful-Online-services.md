@@ -21,7 +21,8 @@
 * https://haveibeenpwned.com/
 
 # SSL/TLS checks
-* [SSL Lab test](https://www.ssllabs.com/ssltest/) 
+* [SSL Lab test](https://www.ssllabs.com/ssltest/)
+* [Bad SSL config test](https://badssl.com/) 
 * [Certificate revocation check](https://certificate.revocationcheck.com/)
 * [How is my SSL Client](https://www.howsmyssl.com/)
 * [RC4 check](https://rc4.io/)
