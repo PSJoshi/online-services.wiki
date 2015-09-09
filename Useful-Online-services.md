@@ -25,3 +25,10 @@
 * [Certificate revocation check](https://certificate.revocationcheck.com/)
 * [How is my SSL Client](https://www.howsmyssl.com/)
 * [RC4 check](https://rc4.io/)
+* [cert-test.sandbox.google.com (from Google FAQ for Certificate Changes - https://pki.google.com/faq.html)](https://cert-test.sandbox.google.com/)
+* Self test for TLS - https://www.tls-o-matic.com/
+
+# Http checks
+* [Runscope community projects](https://www.runscope.com/community)
+** http request/response service - https://httpbin.org/
+** http status codes - http://httpstatus.es/
