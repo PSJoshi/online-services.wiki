@@ -17,7 +17,9 @@
 # Security headers check 
 * https://securityheaders.io/
 * https://report-uri.io/
- Thanks to Troy Hunt.
+
+Thanks to Troy Hunt.
+* https://securityheaders.com/
 
 # Have I been pwned
 * https://haveibeenpwned.com/
