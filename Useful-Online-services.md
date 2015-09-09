@@ -24,6 +24,10 @@ Thanks to Troy Hunt.
 # Have I been pwned
 * https://haveibeenpwned.com/
 
+# Check if website is up
+* http://www.currentlydown.com
+* http://www.isitdownrightnow.com
+
 # SSL/TLS checks
 * [SSL Lab test](https://www.ssllabs.com/ssltest/)
 * [Bad SSL config test](https://badssl.com/) 
