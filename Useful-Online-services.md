@@ -30,5 +30,5 @@
 
 # Http checks
 * [Runscope community projects](https://www.runscope.com/community)
-** http request/response service - https://httpbin.org/
-** http status codes - http://httpstatus.es/
+  * http request/response service - https://httpbin.org/
+  * http status codes - http://httpstatus.es/
