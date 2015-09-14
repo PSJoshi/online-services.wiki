@@ -44,7 +44,7 @@ Thanks to Troy Hunt.
   * http status codes - http://httpstatus.es/
 
 # URL scanner / Web site reputation check
-* [Site safety center](http://global.sitesafety.trendmicro.com/)
+* [Trend Micro Site safety center](http://global.sitesafety.trendmicro.com/)
 * [Sucuri site checker](https://sitecheck.sucuri.net//)
 * [Virustotal url scanner](https://www.virustotal.com/)
 * [Urlcheck.info](http://urlcheck.info/en/)
