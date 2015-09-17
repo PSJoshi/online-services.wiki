@@ -49,3 +49,6 @@ Thanks to Troy Hunt.
 * [Virustotal url scanner](https://www.virustotal.com/)
 * [Urlcheck.info](http://urlcheck.info/en/)
 * [Urlquery.net scanner](https://urlquery.net/)
+
+# Whois queries
+* Whois lookup - https://whoisology.com
