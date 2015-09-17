@@ -51,4 +51,5 @@ Thanks to Troy Hunt.
 * [Urlquery.net scanner](https://urlquery.net/)
 
 # Whois queries
+* TeamCymru whois service - http://whois.cymru.com/
 * Whois lookup - https://whoisology.com
