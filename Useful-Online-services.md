@@ -7,6 +7,7 @@
 * DNS Measurement Factory - http://dns.measurement-factory.com/tools/
 * DNS inspect - http://www.dnsinspect.com/
 * DNS zone visualizations - http://dnsviz.net
+* DNS report - http://viewdns.info/
 
 # Exploit databases
 * http://milw00rm.org/search.php
