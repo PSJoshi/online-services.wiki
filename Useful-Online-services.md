@@ -38,6 +38,7 @@ Thanks to Troy Hunt.
 * [RC4 check](https://rc4.io/)
 * [cert-test.sandbox.google.com (from Google FAQ for Certificate Changes - https://pki.google.com/faq.html)](https://cert-test.sandbox.google.com/)
 * Self test for TLS - https://www.tls-o-matic.com/
+* Disable SSLv3 - http://disablessl3.com/
 
 # Http checks
 * [Runscope community projects](https://www.runscope.com/community)
