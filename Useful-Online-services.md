@@ -45,14 +45,19 @@ Thanks to Troy Hunt.
 * [Runscope community projects](https://www.runscope.com/community)
   * http request/response service - https://httpbin.org/
   * http status codes - http://httpstatus.es/
+* Http Security Report - https://httpsecurityreport.com/
 
 # URL scanner / Web site reputation check
 * [Trend Micro Site safety center](http://global.sitesafety.trendmicro.com/)
 * [Sucuri site checker](https://sitecheck.sucuri.net//)
-* [Virustotal url scanner](https://www.virustotal.com/)
+* [Virustotal url scanner](https://www.virustotal.com/) 
 * [Urlcheck.info](http://urlcheck.info/en/)
 * [Urlquery.net scanner](https://urlquery.net/)
 
 # Whois queries
 * TeamCymru whois service - http://whois.cymru.com/
 * Whois lookup - https://whoisology.com
+
+# Security tools links
+* Troy’s ultimate list of security links - http://www.troyhunt.com/2015/09/troys-ultimate-list-of-security-links.html?m=1
+* 
