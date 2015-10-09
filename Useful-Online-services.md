@@ -71,5 +71,5 @@ Thanks to Troy Hunt.
 # Internet IPv4/IPv6 scan data repository
 * [ Internet-Wide Scan Data Repository](https://scans.io/)
 
-# Protocol information
+# Interesting information
 * Protocol numbers - http://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml
