@@ -65,5 +65,7 @@ Thanks to Troy Hunt.
 # Security tools links
 * Troy’s ultimate list of security links - http://www.troyhunt.com/2015/09/troys-ultimate-list-of-security-links.html?m=1
 
+# Security guides
+* Drupal security guide - http://openconcept.ca/sites/openconcept/files/drupal_security_best_practices_v1.2.1_-_2015-10-8_0.pdf
 # Internet IPv4/IPv6 scan data repository
 * [ Internet-Wide Scan Data Repository](https://scans.io/)
