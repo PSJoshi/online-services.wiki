@@ -73,3 +73,7 @@ Thanks to Troy Hunt.
 
 # Interesting information
 * Protocol numbers - http://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml
+
+# CentOS Repositories
+* Remi - http://rpms.famillecollet.com/
+* http://pkgs.org/
