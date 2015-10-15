@@ -62,6 +62,19 @@ Thanks to Troy Hunt.
 * TeamCymru whois service - http://whois.cymru.com/
 * Whois lookup - https://whoisology.com
 
+# Verify SSL/TLS ciphers
+* Qualys SSL Labs - https://www.ssllabs.com/ssltest/
+* Qualys SSL Labs(dev) - https://dev.ssllabs.com/ssltest/
+* Symantec Crypto report - https://cryptoreport.websecurity.symantec.com/checker/
+* Symantec Certificate CSR check - https://cryptoreport.websecurity.symantec.com/checker/views/csrCheck.jsp
+* Wormly Web Server Tester - https://www.wormly.com/test_ssl
+* DigiCert SSL Installation Diagnostics Tool - https://www.digicert.com/help/ 
+* SSL shopper - http://www.sslshopper.com/ssl-checker.html
+* Globalsign ssl check - https://sslcheck.globalsign.com/en_US
+* Comodo SSL analyzer - https://sslanalyzer.comodoca.com/
+* SSL checker - https://www.sslchecker.com/sslchecker
+* SSL Client(browser) test - https://www.howsmyssl.com/
+
 # Security tools links
 * Troy’s ultimate list of security links - http://www.troyhunt.com/2015/09/troys-ultimate-list-of-security-links.html?m=1
 
