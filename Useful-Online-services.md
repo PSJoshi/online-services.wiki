@@ -57,6 +57,13 @@ Thanks to Troy Hunt.
 * [Virustotal url scanner](https://www.virustotal.com/) 
 * [Urlcheck.info](http://urlcheck.info/en/)
 * [Urlquery.net scanner](https://urlquery.net/)
+* [scanmyserver](https://www.scanmyserver.com/)
+* [Qualys Freescan](https://www.qualys.com/forms/freescan/)
+* [Quttera](http://www.quttera.com/)
+* [Detectify](https://detectify.com/)
+* [Webinspector](https://app.webinspector.com/)
+* [Sitelock](https://www.sitelock.com/)
+* [Asafaweb](https://asafaweb.com/)
 
 # Whois queries
 * TeamCymru whois service - http://whois.cymru.com/
