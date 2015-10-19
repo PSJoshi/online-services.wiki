@@ -43,6 +43,7 @@ Thanks to Troy Hunt.
 * [cert-test.sandbox.google.com (from Google FAQ for Certificate Changes - https://pki.google.com/faq.html)](https://cert-test.sandbox.google.com/)
 * Self test for TLS - https://www.tls-o-matic.com/
 * Disable SSLv3 - http://disablessl3.com/
+* Diffie-Hellman cipher suite test for TLS - https://weakdh.org/sysadmin.html
 * Testing TLS/SSL encryption using command line - https://testssl.sh/
 
 # Http checks
