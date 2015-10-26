@@ -89,6 +89,15 @@ Thanks to Troy Hunt.
 # Security guides
 * Drupal security guide - http://openconcept.ca/sites/openconcept/files/drupal_security_best_practices_v1.2.1_-_2015-10-8_0.pdf
 
+# Online virus scanners
+* https://www.virustotal.com/en
+* https://www.metascan-online.com
+* https://virusscan.jotti.org/
+* https://analysis.avira.com/en/submit
+* http://utscan.unthreat.com/
+* http://nodistribute.com/
+* https://www.fortiguard.com/virusscanner
+
 # Internet IPv4/IPv6 scan data repository
 * [ Internet-Wide Scan Data Repository](https://scans.io/)
 
