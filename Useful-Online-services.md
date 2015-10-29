@@ -98,6 +98,9 @@ Thanks to Troy Hunt.
 * http://nodistribute.com/
 * https://www.fortiguard.com/virusscanner
 
+# Outgoing port tester
+* http://portquiz.net/
+
 # Internet IPv4/IPv6 scan data repository
 * [ Internet-Wide Scan Data Repository](https://scans.io/)
 
