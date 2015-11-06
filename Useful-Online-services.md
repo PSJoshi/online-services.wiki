@@ -101,6 +101,9 @@ Thanks to Troy Hunt.
 # Outgoing port tester
 * http://portquiz.net/
 
+# User-agents list
+* http://www.user-agents.org/
+
 # Internet IPv4/IPv6 scan data repository
 * [ Internet-Wide Scan Data Repository](https://scans.io/)
 
