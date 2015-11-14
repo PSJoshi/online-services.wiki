@@ -104,6 +104,9 @@ Thanks to Troy Hunt.
 # User-agents list
 * http://www.user-agents.org/
 
+# Browser fingerprinting
+* How unique is your browser - https://panopticlick.eff.org/
+
 # Internet IPv4/IPv6 scan data repository
 * [ Internet-Wide Scan Data Repository](https://scans.io/)
 
