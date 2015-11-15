@@ -11,7 +11,7 @@
 * AXFR zone transfer test - http://checkdnspropagation.com/axfr/
 
 # Email setup check
-* Pingabilityh web check and alert service - http://pingability.com/zoneinfo.jsp
+* Pingability web check and alert service - http://pingability.com/zoneinfo.jsp
 
 # Exploit databases
 * http://milw00rm.org/search.php
