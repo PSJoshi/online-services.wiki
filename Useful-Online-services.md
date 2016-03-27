@@ -119,3 +119,6 @@ Thanks to Troy Hunt.
 # CentOS Repositories
 * Remi - http://rpms.famillecollet.com/
 * http://pkgs.org/
+
+# Generic Top Level Domain Statistic
+* https://namestat.org
