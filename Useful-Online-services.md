@@ -21,7 +21,7 @@
 * https://www.intelligentexploit.com/
 
 # Security headers check 
-* https://securityheaders.io/
+* https://securityheaders.com/
 * https://report-uri.io/
 
 Thanks to Troy Hunt.
